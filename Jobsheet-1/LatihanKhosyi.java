@@ -4,6 +4,6 @@ public class LatihanKhosyi{
         System.out.println("Halo, nama saya adalah Khosyi!");
 
         System.out.print("\nBelajar java itu mudah!");
-        //System.out.print("\nSemakin sering mencoba, semakin jago.");     
+        System.out.print("\nSemakin sering mencoba, semakin jago.");     
     }
 }
